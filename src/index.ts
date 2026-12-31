@@ -13,6 +13,7 @@ app.get("/", (req: Request, res: Response) => {
 });
 
 
+
 app.listen(ServerConfig.PORT || 5001, ()=> {
     console.log(`Server running on http://localhost:${ServerConfig.PORT}`);
 })
